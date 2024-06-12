@@ -3,10 +3,10 @@
 
 파일디스크립터 | 목적 | 할당 시점 | 관련 파일
 -- | -- | -- | -- | 
-0 (STDIN_FILENO) | 표준 입력 | 자동 할당 (키보드, 파일, 터미널 등) | `/dev/stdin` -> `/proc/self/fd/0` -> `/dev/pts/0`
-1 (STDOUT_FILENO) | 표준 출력 | 자동 할당 (스크린, 데이터베이스 등) | `/dev/stdout` -> `/proc/self/fd/1` -> `/dev/pts/0`
-2 (STDERR_FILENO) | 표준 에러 | 자동 할당 (파일, 터미널 등) | `/dev/stderr` -> `/proc/self/fd/2` -> `/dev/pts/0`
-... | 임의의 파일 | 파일을 생성하거나 열었을 때 순차적으로 할당 | `/dev/fd/#` -> `/proc/self/fd/#`
+0 (STDIN_FILENO) | 표준 입력 | 자동 할당 (키보드, 파일, 터미널 등) | `/dev/stdin` > `/proc/self/fd/0` > `/dev/pts/0`
+1 (STDOUT_FILENO) | 표준 출력 | 자동 할당 (스크린, 데이터베이스 등) | `/dev/stdout` > `/proc/self/fd/1` > `/dev/pts/0`
+2 (STDERR_FILENO) | 표준 에러 | 자동 할당 (파일, 터미널 등) | `/dev/stderr` > `/proc/self/fd/2` > `/dev/pts/0`
+... | 임의의 파일 | 파일을 생성하거나 열었을 때 순차적으로 할당 | `/dev/fd/#` > `/proc/self/fd/#`
 
 ## 프로세스 관련 파일
 ### 열린 파일 목록 확인
