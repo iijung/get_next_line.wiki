@@ -6,7 +6,7 @@
 0 (STDIN_FILENO) | 표준 입력 | 자동 할당 | `/dev/stdin` -> `/proc/self/fd/0` -> `/dev/pts/0`
 1 (STDOUT_FILENO) | 표준 출력 | 자동 할당 | `/dev/stdout` -> `/proc/self/fd/1` -> `/dev/pts/0`
 2 (STDERR_FILENO) | 표준 에러 | 자동 할당 | `/dev/stderr` -> `/proc/self/fd/2` -> `/dev/pts/0`
-... | 임의의 파일 | 파일을 생성하거나 열었을 때 순차 할당 | `/dev/fd/#` -> `/proc/self/fd/#`
+... | 임의의 파일 | 순차 할당 | `/dev/fd/#` -> `/proc/self/fd/#`
 
 ## 프로세스 관련 파일
 ### 열린 파일 목록 확인
